@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "game": "Skyrim Special Edition",
+  "files": {
+    "skyrimse.exe": {
+      "size": 37910440,
+      "partPattern": "SkyrimSE.exe.part{index}",
+      "partCount": 2,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "bink2w64.dll": {
+      "size": 391360,
+      "parts": [
+        "bink2w64.dll"
+      ]
+    },
+    "data\\_resourcepack.bsa": {
+      "size": 916509890,
+      "partPattern": "Data/_ResourcePack.bsa.part{index}",
+      "partCount": 44,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\_resourcepack.esl": {
+      "size": 78483,
+      "parts": [
+        "Data/_ResourcePack.esl"
+      ]
+    },
+    "data\\ccbgssse001-fish.bsa": {
+      "size": 377675522,
+      "partPattern": "Data/ccBGSSSE001-Fish.bsa.part{index}",
+      "partCount": 19,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\ccbgssse001-fish.esm": {
+      "size": 1425176,
+      "parts": [
+        "Data/ccBGSSSE001-Fish.esm"
+      ]
+    },
+    "data\\ccbgssse025-advdsgs.bsa": {
+      "size": 1092876237,
+      "partPattern": "Data/ccBGSSSE025-AdvDSGS.bsa.part{index}",
+      "partCount": 53,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\ccbgssse025-advdsgs.esm": {
+      "size": 812873,
+      "parts": [
+        "Data/ccBGSSSE025-AdvDSGS.esm"
+      ]
+    },
+    "data\\ccbgssse037-curios.bsa": {
+      "size": 111740475,
+      "partPattern": "Data/ccBGSSSE037-Curios.bsa.part{index}",
+      "partCount": 6,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\ccbgssse037-curios.esl": {
+      "size": 37476,
+      "parts": [
+        "Data/ccBGSSSE037-Curios.esl"
+      ]
+    },
+    "data\\ccqdrsse001-survivalmode.bsa": {
+      "size": 12835601,
+      "parts": [
+        "Data/ccQDRSSE001-SurvivalMode.bsa"
+      ]
+    },
+    "data\\ccqdrsse001-survivalmode.esl": {
+      "size": 240724,
+      "parts": [
+        "Data/ccQDRSSE001-SurvivalMode.esl"
+      ]
+    },
+    "data\\dawnguard.esm": {
+      "size": 25884488,
+      "partPattern": "Data/Dawnguard.esm.part{index}",
+      "partCount": 2,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\dragonborn.esm": {
+      "size": 64664159,
+      "partPattern": "Data/Dragonborn.esm.part{index}",
+      "partCount": 4,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\hearthfires.esm": {
+      "size": 3979105,
+      "parts": [
+        "Data/HearthFires.esm"
+      ]
+    },
+    "data\\marketplacetextures.bsa": {
+      "size": 3224203,
+      "parts": [
+        "Data/MarketplaceTextures.bsa"
+      ]
+    },
+    "data\\skyrim - animations.bsa": {
+      "size": 65155583,
+      "partPattern": "Data/Skyrim - Animations.bsa.part{index}",
+      "partCount": 4,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - interface.bsa": {
+      "size": 106921497,
+      "partPattern": "Data/Skyrim - Interface.bsa.part{index}",
+      "partCount": 6,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - meshes0.bsa": {
+      "size": 1153136827,
+      "partPattern": "Data/Skyrim - Meshes0.bsa.part{index}",
+      "partCount": 55,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - meshes1.bsa": {
+      "size": 378759883,
+      "partPattern": "Data/Skyrim - Meshes1.bsa.part{index}",
+      "partCount": 19,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - misc.bsa": {
+      "size": 17658991,
+      "parts": [
+        "Data/Skyrim - Misc.bsa"
+      ]
+    },
+    "data\\skyrim - shaders.bsa": {
+      "size": 67768230,
+      "partPattern": "Data/Skyrim - Shaders.bsa.part{index}",
+      "partCount": 4,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - sounds.bsa": {
+      "size": 1538656059,
+      "partPattern": "Data/Skyrim - Sounds.bsa.part{index}",
+      "partCount": 74,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures0.bsa": {
+      "size": 659448974,
+      "partPattern": "Data/Skyrim - Textures0.bsa.part{index}",
+      "partCount": 32,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures1.bsa": {
+      "size": 1511492648,
+      "partPattern": "Data/Skyrim - Textures1.bsa.part{index}",
+      "partCount": 73,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures2.bsa": {
+      "size": 1345109830,
+      "partPattern": "Data/Skyrim - Textures2.bsa.part{index}",
+      "partCount": 65,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures3.bsa": {
+      "size": 1406304717,
+      "partPattern": "Data/Skyrim - Textures3.bsa.part{index}",
+      "partCount": 68,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures4.bsa": {
+      "size": 1265325033,
+      "partPattern": "Data/Skyrim - Textures4.bsa.part{index}",
+      "partCount": 61,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures5.bsa": {
+      "size": 810446049,
+      "partPattern": "Data/Skyrim - Textures5.bsa.part{index}",
+      "partCount": 39,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures6.bsa": {
+      "size": 107081915,
+      "partPattern": "Data/Skyrim - Textures6.bsa.part{index}",
+      "partCount": 6,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures7.bsa": {
+      "size": 700871549,
+      "partPattern": "Data/Skyrim - Textures7.bsa.part{index}",
+      "partCount": 34,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - textures8.bsa": {
+      "size": 214496000,
+      "partPattern": "Data/Skyrim - Textures8.bsa.part{index}",
+      "partCount": 11,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim - voices_en0.bsa": {
+      "size": 1805869173,
+      "partPattern": "Data/Skyrim - Voices_en0.bsa.part{index}",
+      "partCount": 87,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\skyrim.esm": {
+      "size": 249752131,
+      "partPattern": "Data/Skyrim.esm.part{index}",
+      "partCount": 12,
+      "partDigits": 2,
+      "partStart": 0
+    },
+    "data\\update.esm": {
+      "size": 19121864,
+      "parts": [
+        "Data/Update.esm"
+      ]
+    },
+    "data\\video\\bgs_logo.bik": {
+      "size": 13835808,
+      "parts": [
+        "Data/Video/BGS_Logo.bik"
+      ]
+    },
+    "high.ini": {
+      "size": 906,
+      "parts": [
+        "High.ini"
+      ]
+    },
+    "low.ini": {
+      "size": 898,
+      "parts": [
+        "Low.ini"
+      ]
+    },
+    "medium.ini": {
+      "size": 898,
+      "parts": [
+        "Medium.ini"
+      ]
+    },
+    "skyrim.ccc": {
+      "size": 2035,
+      "parts": [
+        "Skyrim.ccc"
+      ]
+    },
+    "skyrim\\skyrimprefs.ini": {
+      "size": 3498,
+      "parts": [
+        "Skyrim/SkyrimPrefs.ini"
+      ]
+    },
+    "skyrim_default.ini": {
+      "size": 1859,
+      "parts": [
+        "Skyrim_Default.ini"
+      ]
+    },
+    "ultra.ini": {
+      "size": 911,
+      "parts": [
+        "Ultra.ini"
+      ]
+    }
+  }
+}
