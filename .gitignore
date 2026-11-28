@@ -1,0 +1,7 @@
+# game data stays local - bring your own files
+files/skyrim-files/
+*.log
+
+# os junk
+Thumbs.db
+.DS_Store
