@@ -8,3 +8,5 @@ All credits go to slqnt and bethesda, i am not affiliated with them in any way.
 Go follow slqnt, this is his github user:https://github.com/slqntdevss
 
 have fun.
+
+Also, if you wanna host on static sites, idgaf, just make sure to download this repo WITH git lfs
