@@ -1,13 +1,10 @@
-skyrim running in the browser, you provide your own files and you can play!  
-[discord server](discord.slqnt.dev)
+# Slqnts-skyrim-port-but-with-an-autoloader
+Slqnts skyrim port (all credits go to him and bethesda) but with an autoloader. This version is special version, not the legacy one.
 
-## how do i use it?
+How this works is that this autoloader finds the split files (20mb), merges them into one complete file, and then it gives it to the browser and then it reads it and you can play.
 
-either go to [skyrim.slqnt.dev](https://skyrim.slqnt.dev) or clone this repo and set up a server that sends COOP/COEP headers to allow for multithreading.  
-(this port does have a build that doesnt require any threads but it runs slower, its recommended for cpus that have less than 4 cores or any lowend machine)
+All credits go to slqnt and bethesda, i am not affiliated with them in any way.
 
-## something broke! what do i do?
+Go follow slqnt, this is his github user:https://github.com/slqntdevss
 
-either join the discord (invite above) and make a bug report or make a github issue, ill try to be active and fix as many bugs as i can
-
-meow <3
+have fun.
