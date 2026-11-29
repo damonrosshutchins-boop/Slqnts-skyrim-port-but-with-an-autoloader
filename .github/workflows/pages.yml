@@ -1,0 +1,58 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the shell only
+        # The game data is ~15 GB and never reaches the artifact, so fetch just
+        # the files the build needs (blobless clone + sparse checkout).
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*.html
+            /*.js
+            /*.wasm
+            /files/launch.js
+            /files/modules.js
+            /files/modules_mt.js
+            /files/gfx_worker_wgpu.js
+            /files/data/**
+            /files/skyrim-files/manifest.json
+            /scripts/**
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build _site
+        run: node scripts/build-pages.mjs
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
